@@ -1,0 +1,11 @@
+README.md
+data_generator.py
+database.py
+employee.py
+main.py
+setup.py
+myApp.egg-info/PKG-INFO
+myApp.egg-info/SOURCES.txt
+myApp.egg-info/dependency_links.txt
+myApp.egg-info/entry_points.txt
+myApp.egg-info/top_level.txt
